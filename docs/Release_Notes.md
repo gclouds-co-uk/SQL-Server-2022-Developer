@@ -5,6 +5,21 @@ nav_order: 3
 ---
 # SQL Server 2022 Developer Edition on Windows Server 2022 Datacenter - Release Notes
 
+# Version SQL2022DEV-2026Q4V4
+
+## Key Changes and Updates
+
+### 1. SQL Cumulative Update
+- **Deployment of SQL Cumulative Update 28 (KB5125472)**: The version is 16.0.4325.4 (released December 11, 2026; 91 fixes).
+
+### 2. Windows OS Update
+- **Base Image Update**: The Windows Server 2022 Datacenter base image has been updated to v20261210 and includes the December 8, 2026 cumulative update (KB5133464, OS build 20348.6016).
+
+### 3. Security Enhancements
+- **Fixed Common Vulnerabilities and Exposures (CVEs)**:
+  - Mitigated 14 critical and high-severity CVEs (up to CVSS 9.8) flagged by Google Cloud Marketplace against the previous image, including CVE-2026-111497 (Brotli decoder) and 13 Windows platform CVEs. All are fixed for Windows Server 2022 by the cumulative updates (KB5131090, superseded by KB5133464). The image ships .NET Framework 4.8 only (no .NET Core runtime, no Brotli decompression opt-in).
+  - General vulnerabilities addressed through standard OS patching, v20261210.
+
 # Version SQL2022DEV-2026Q4-08112026
 
 ## Key Changes and Updates
